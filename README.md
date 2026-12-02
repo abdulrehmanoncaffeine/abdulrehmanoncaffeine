@@ -2,9 +2,9 @@
 
 ### Computer Science Student @ GIKI
 
-I'm a Computer Science student interested in understanding how technology works and using that knowledge to build things that solve real problems.
+CS student at GIKI. Interested in how things work, why they work, and occasionally why they don't.
 
-I enjoy exploring the intersection of software, intelligent systems, and hardware, and I'm always looking for something new to learn or experiment with.
+I enjoy exploring the intersection of software, intelligent systems, and hardware. Usually there's something new to learn, build, or break.
 
 ### Stuff that Interests Me
 
@@ -12,9 +12,9 @@ I enjoy exploring the intersection of software, intelligent systems, and hardwar
 - Robotics and Embedded Systems
 - Automation and Intelligent Systems
 - Software Engineering
-- Quantum Computing ( a future area I'm particularly curious about )
+- Quantum Computing (a future rabbit hole, perhaps)
 
-### Tech Stack ( in progress.... )
+### Things I've Used (so far)
 
 **Languages & Web Technologies**
 
@@ -24,7 +24,7 @@ C++ · C · Python · JavaScript · HTML · CSS
 
 Git · GitHub · VS Code · Visual Studio · React · Vite · Streamlit
 
-### Projects ( stuff that did work out )
+### Projects (stuff that did work out.)
 
 - [Chess in C++](https://github.com/abdulrehmanoncaffeine/chess_cpp) — A chess implementation exploring programming fundamentals.
 - [Version Control in C++](https://github.com/abdulrehmanoncaffeine/version_control_cpp) — An implementation exploring the concepts behind version control.
@@ -40,8 +40,8 @@ Git · GitHub · VS Code · Visual Studio · React · Vite · Streamlit
 
 ### My Approach
 
-I believe the best way to learn is to build, experiment, make mistakes, and understand why things work the way they do.
+Usually learning something, building something, or trying to figure out what broke.
 
-I'm here to keep learning, collaborate with interesting people, and turn ideas into working projects.
+Sometimes all three.
 
 ---
