@@ -24,7 +24,7 @@ C++ · C · Python · JavaScript · HTML · CSS
 
 Git · GitHub · VS Code · Visual Studio · React · Vite · Streamlit
 
-### 🚀 Projects
+### Projects ( stuff that did work out )
 
 - [Chess in C++](https://github.com/abdulrehmanoncaffeine/chess_cpp) — A chess implementation exploring programming fundamentals.
 - [Version Control in C++](https://github.com/abdulrehmanoncaffeine/version_control_cpp) — An implementation exploring the concepts behind version control.
