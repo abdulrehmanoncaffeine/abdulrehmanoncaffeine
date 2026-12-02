@@ -12,14 +12,24 @@ I enjoy exploring the intersection of software, intelligent systems, and hardwar
 - Robotics and Embedded Systems
 - Automation and Intelligent Systems
 - Software Engineering
-- Quantum Computing — a future area I’m particularly curious about
+- Quantum Computing — a future area I'm particularly curious about
 
-### 🛠️ Things I've Built
+### 💻 Tech Stack
 
-- **Chess in C++** — a chess implementation exploring programming fundamentals.
-- **Version Control in C++** — an implementation exploring the concepts behind version control.
-- **Expense Tracker Web App** — a web-based application built with React and Vite.
-- **Ghalib Medical Assistant** — a Python-based medical assistant project.
+**Languages & Web Technologies**
+
+C++ · C · Python · JavaScript · HTML · CSS
+
+**Tools & Frameworks**
+
+Git · GitHub · VS Code · Visual Studio · React · Vite · Streamlit
+
+### 🚀 Projects
+
+- [Chess in C++](https://github.com/abdulrehmanoncaffeine/chess_cpp) — A chess implementation exploring programming fundamentals.
+- [Version Control in C++](https://github.com/abdulrehmanoncaffeine/version_control_cpp) — An implementation exploring the concepts behind version control.
+- [Expense Tracker Web App](https://github.com/abdulrehmanoncaffeine/expense_tracker_web_app) — A web-based expense tracking application built with React and Vite.
+- [Ghalib Medical Assistant](https://github.com/abdulrehmanoncaffeine/ghalib_medical_assistant) — A Python-based medical assistant project.
 
 ### 🌱 Currently Learning
 
