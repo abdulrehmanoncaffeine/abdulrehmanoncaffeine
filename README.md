@@ -1,20 +1,20 @@
-# Hey, I'm Abdul Rehman 👋
+# Hey, I'm Abdul Rehman 
 
-### Computer Science Student | GIKI
+### Computer Science Student @ GIKI
 
 I'm a Computer Science student interested in understanding how technology works and using that knowledge to build things that solve real problems.
 
-I enjoy exploring the intersection of software, intelligent systems, and hardware — and I'm always looking for something new to learn or experiment with.
+I enjoy exploring the intersection of software, intelligent systems, and hardware, and I'm always looking for something new to learn or experiment with.
 
-### 🧠 Areas of Interest
+### Stuff that Interests Me
 
 - Artificial Intelligence & Machine Learning
 - Robotics and Embedded Systems
 - Automation and Intelligent Systems
 - Software Engineering
-- Quantum Computing — a future area I'm particularly curious about
+- Quantum Computing ( a future area I'm particularly curious about )
 
-### 💻 Tech Stack
+### Tech Stack ( in progress.... )
 
 **Languages & Web Technologies**
 
@@ -31,19 +31,17 @@ Git · GitHub · VS Code · Visual Studio · React · Vite · Streamlit
 - [Expense Tracker Web App](https://github.com/abdulrehmanoncaffeine/expense_tracker_web_app) — A web-based expense tracking application built with React and Vite.
 - [Ghalib Medical Assistant](https://github.com/abdulrehmanoncaffeine/ghalib_medical_assistant) — A Python-based medical assistant project.
 
-### 🌱 Currently Learning
+### Currently Learning
 
 - Strengthening my foundations in Computer Science.
 - Exploring AI/ML and practical applications of intelligent systems.
 - Learning more about software development, systems, and hardware.
 - Exploring the possibilities of emerging technologies.
 
-### 💡 My Approach
+### My Approach
 
 I believe the best way to learn is to build, experiment, make mistakes, and understand why things work the way they do.
 
 I'm here to keep learning, collaborate with interesting people, and turn ideas into working projects.
 
 ---
-
-*Curious by nature. Building as I learn.*
